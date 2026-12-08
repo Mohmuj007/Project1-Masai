@@ -1,3 +1,6 @@
 print("Mohamed")
 print("Mujahith")
 print("Yasmin Nihar")
+print("Cristiano Ronaldo")
+print("Lionel Messi")
+print("Neymar Jr")
